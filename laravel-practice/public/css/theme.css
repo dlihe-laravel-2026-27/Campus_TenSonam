@@ -1,0 +1,21 @@
+:root {
+    --bs-primary: #c32146;
+    --bs-primary-rgb: 195, 33, 70;
+    --bs-link-color: #c32146;
+    --bs-link-color-rgb: 195, 33, 70;
+    --bs-link-hover-color: #9c1a38;
+    --bs-link-hover-color-rgb: 156, 26, 56;
+    --bs-warning: #f0bb45;
+    --bs-warning-rgb: 240, 187, 69;
+}
+
+.navbar-brand,
+.navbar-brand:hover,
+.navbar-brand:focus {
+    color: #f0bb45;
+}
+
+.navbar-dark {
+    --bs-navbar-color: rgba(255, 255, 255, 0.9);
+    --bs-navbar-hover-color: #ffffff;
+}
