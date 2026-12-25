@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Campus Kalsang</title>
+    <title>Campus Sonam</title>
     <style>
         body { font-family: system-ui, sans-serif; max-width: 650px; margin: 40px auto; padding: 0 20px; background: #f8fafc; color: #1e293b; }
         .card { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 16px; }
@@ -11,7 +11,7 @@
     </style>
 </head>
 <body>
-    <h1>Welcome to Campus Kalsang!</h1>
+    <h1>Welcome to Campus Sonam!</h1>
     <p>Post and view campus announcements below.</p>
 
     <div class="card">
