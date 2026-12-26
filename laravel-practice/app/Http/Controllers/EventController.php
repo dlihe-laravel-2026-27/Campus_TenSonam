@@ -11,4 +11,10 @@ class EventController extends Controller
         $events = Event::with('club')->get();
         return view('events.index', compact('events'));
     }
+
+    public function show(Event $event)
+    {
+        $event->load('club');
+        return view('events.show', compact('event'));
+    }
 }
